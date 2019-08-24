@@ -8,4 +8,6 @@ The study will facilitate the Consumer finance company to make correct risk asse
 
 The analysis will eventually help in mitigating the risk of issuing loans that borrower has a high potential to default.
 
+![Lending Case Study](https://github.com/rchaudharydbl/Lending-Club-Case-Study/blob/master/Lending%20Case%20Study%20slide%202.JPG)
+
 ![Lending Club Case](https://github.com/rchaudharydbl/Lending-Club-Case-Study/blob/master/Lending%20Case%20Study.JPG)
